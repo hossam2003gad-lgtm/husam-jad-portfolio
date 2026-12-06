@@ -35,6 +35,7 @@ const PROJECTS = [
           <li><strong>تجربة متعددة اللغات:</strong> دعم أصيل لـ 7 لغات بينها العربية (<bdi dir="ltr">RTL</bdi>) والإنجليزية والفرنسية.</li>
           <li><strong>المركز المالي بالشيكل:</strong> متابعة التحويلات البنكية والمحافظ المحلية (<bdi dir="ltr">PalPay, Jawwal Pay, Reflect</bdi>) وخطط الأقساط ودفتر قيود محمي.</li>
           <li><strong>إدارة الدورات والشهادات:</strong> جدولة المحاضرات، تذكيرات تلقائية قبل 24 ساعة، وشهادات رقمية موثقة عبر رمز <bdi dir="ltr">QR</bdi>.</li>
+          <li><strong>الروابط الرسمية:</strong> <a href="https://shatcompany.com/" target="_blank" rel="noopener"><bdi dir="ltr">shatcompany.com</bdi></a>، <a href="https://academy.shatcompany.com" target="_blank" rel="noopener"><bdi dir="ltr">academy.shatcompany.com</bdi></a>، <a href="https://www.linkedin.com/in/shat-development-6aa610442/" target="_blank" rel="noopener">LinkedIn (<bdi dir="ltr">shat-development-6aa610442</bdi>)</a>، <a href="https://www.instagram.com/shat.ps/" target="_blank" rel="noopener">Instagram (<bdi dir="ltr">@shat.ps</bdi>)</a>، و<a href="https://www.facebook.com/shat.development.growth" target="_blank" rel="noopener">Facebook (<bdi dir="ltr">shat.development.growth</bdi>)</a>.</li>
         </ul>
       `,
       en: `
@@ -44,6 +45,7 @@ const PROJECTS = [
           <li><strong>7-Locale Native Experience:</strong> Crafted localization across Arabic (RTL), English, French, Spanish, Italian, German, and Turkish.</li>
           <li><strong>Localized ILS Finance Hub:</strong> Bank transfer and local wallet receipt verification (<bdi dir="ltr">PalPay, Jawwal Pay, Reflect</bdi>), installment tracking, and immutable ledger records.</li>
           <li><strong>Academy & QR Certification:</strong> Cohort scheduling, automated 24-hour reminders, trainer evaluations, and QR-verifiable digital certificates.</li>
+          <li><strong>Official Web &amp; Social Links:</strong> <a href="https://shatcompany.com/" target="_blank" rel="noopener">shatcompany.com</a>, <a href="https://academy.shatcompany.com" target="_blank" rel="noopener">academy.shatcompany.com</a>, <a href="https://www.linkedin.com/in/shat-development-6aa610442/" target="_blank" rel="noopener">LinkedIn (shat-development-6aa610442)</a>, <a href="https://www.instagram.com/shat.ps/" target="_blank" rel="noopener">Instagram (@shat.ps)</a>, and <a href="https://www.facebook.com/shat.development.growth" target="_blank" rel="noopener">Facebook (shat.development.growth)</a>.</li>
         </ul>
       `
     }
@@ -258,6 +260,21 @@ const PRACTICE_AREAS = [
 ];
 
 const EXPERIENCE = [
+  {
+    period: "01/2026 - Present",
+    role: { ar: "مطور ومهندس أنظمة متكاملة (Full-Stack Systems Architect)", en: "Full-Stack Systems Architect" },
+    org: { ar: "شركة شات للتنمية والتطوير وشات أكاديمي — غزة", en: "SHAT Development & Growth Company — Gaza" },
+    points: [
+      {
+        ar: "هندسة وبناء المنظومة المؤسسية والأكاديمية بـ 7 لغات و8 بوابات صلاحيات متخصصة (<bdi dir=\"ltr\">shatcompany.com</bdi> و<bdi dir=\"ltr\">academy.shatcompany.com</bdi>).",
+        en: "Architected the 7-locale corporate and academy ecosystem across 8 role-based operational portals (shatcompany.com & academy.shatcompany.com)."
+      },
+      {
+        ar: "تطوير المركز المالي بالشيكل والمحافظ الإلكترونية ودفتر القيود المحاسبي مع مسارات الشهادات الرقمية الموثقة برمز <bdi dir=\"ltr\">QR</bdi>.",
+        en: "Engineered the localized ILS finance & installment hub with an immutable ledger and QR-verifiable cohort certification workflows."
+      }
+    ]
+  },
   {
     period: "02/2026 - Present",
     role: { ar: "محاسب ومنسق مشتريات ولوجستيات", en: "Accountant & Procurement Coordinator" },
