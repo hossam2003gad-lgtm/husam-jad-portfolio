@@ -3,298 +3,286 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>أ. حسام جاد (Husam Jad) | استشاري الأنظمة المالية والمحاسبية ومطور المنصات الرقمية</title>
-  <meta name="description" content="البورتفوليو المؤسسي لحسام جاد (Husam Jad): محاسب مالي ومطور أنظمة ERP ومنصات تعليمية وتجارية سحابية متكاملة.">
-  
-  <!-- Typography -->
+  <title>حسام جاد (Husam Jad) | استشاري أنظمة مالية ومطور منصات رقمية</title>
+  <meta name="description" content="البورتفوليو التنفيذي لحسام جاد (Husam Jad): استشاري أنظمة مالية ومحاسبية (IFRS) ومطور منصات ويب سحابية وأنظمة ERP ومتاجر إلكترونية.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B1320'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='700' font-size='26'%3EHJ%3C/text%3E%3C/svg%3E">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-  
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="paper-grain" aria-hidden="true"></div>
 
-  <!-- Sticky Executive Header -->
-  <header class="header-nav">
-    <div class="container nav-container">
-      <a href="#" class="brand-link">
-        <div class="brand-badge">HJ</div>
-        <div>
-          <span class="brand-name" data-i18n="portraitName">أ. حسام جاد</span>
-          <span class="brand-subtitle" data-i18n="portraitRole">استشاري الأنظمة المالية ومطور برمجيات الـ ERP</span>
-        </div>
+  <!-- Floating Fluid Island Navigation -->
+  <header class="island-nav-wrap">
+    <nav class="island-nav" aria-label="التنقل الرئيسي">
+      <a href="#top" class="island-brand">
+        <span class="brand-monogram">HJ</span>
+        <span class="brand-title" data-i18n="brandName">حسام جاد</span>
       </a>
 
-      <ul class="nav-menu">
-        <li><a href="#services" class="nav-item-link" data-i18n="navServices">الخدمات الاستشارية</a></li>
-        <li><a href="#projects" class="nav-item-link" data-i18n="navProjects">المشاريع والأنظمة</a></li>
-        <li><a href="#skills" class="nav-item-link" data-i18n="navSkills">الكفاءات والخبرات</a></li>
-        <li><a href="#career" class="nav-item-link" data-i18n="navCareer">المسار المهني</a></li>
-        <li><a href="#creds" class="nav-item-link" data-i18n="navCreds">الشهادات والتعليم</a></li>
-        <li><a href="#contact" class="nav-item-link" data-i18n="navContact">تواصل معي</a></li>
+      <ul class="island-links">
+        <li><a href="#work" class="island-link" data-i18n="navWork">الأعمال</a></li>
+        <li><a href="#practice" class="island-link" data-i18n="navPractice">مجالات العمل</a></li>
+        <li><a href="#experience" class="island-link" data-i18n="navExperience">المسار المهني</a></li>
+        <li><a href="#contact" class="island-link" data-i18n="navContact">تواصل</a></li>
       </ul>
 
-      <div class="nav-actions">
-        <button id="langToggleBtn" class="lang-btn" aria-label="تبديل اللغة">
-          🌐 English
+      <div class="island-actions">
+        <button id="langToggleBtn" class="lang-pill" type="button" aria-label="تبديل اللغة">
+          <svg class="icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+          <span id="langLabel">EN</span>
         </button>
-        <a href="assets/Husam_Jad_CV.pdf" download="Husam_Jad_CV.pdf" class="btn-cv-header desktop-only" data-i18n="btnDownloadCvShort">
-          📄 السيرة الذاتية (CV)
-        </a>
-        <a href="#contact" class="btn-primary desktop-only" data-i18n="btnHireMe">
-          وظّف حسام
-        </a>
-        <button id="mobileMenuToggle" class="mobile-menu-toggle" aria-label="فتح القائمة">
-          <span class="hamburger-bar"></span>
-          <span class="hamburger-bar"></span>
-          <span class="hamburger-bar"></span>
-        </button>
-      </div>
-    </div>
 
-    <!-- Mobile Drawer Menu -->
-    <div id="mobileDrawer" class="mobile-drawer">
-      <ul class="mobile-nav-list">
-        <li><a href="#services" class="mobile-nav-link" data-i18n="navServices">الخدمات الاستشارية</a></li>
-        <li><a href="#projects" class="mobile-nav-link" data-i18n="navProjects">المشاريع والأنظمة</a></li>
-        <li><a href="#skills" class="mobile-nav-link" data-i18n="navSkills">الكفاءات والخبرات</a></li>
-        <li><a href="#career" class="mobile-nav-link" data-i18n="navCareer">المسار المهني</a></li>
-        <li><a href="#creds" class="mobile-nav-link" data-i18n="navCreds">الشهادات والتعليم</a></li>
-        <li><a href="#contact" class="mobile-nav-link" data-i18n="navContact">تواصل معي</a></li>
-      </ul>
-      <div class="mobile-drawer-actions">
-        <a href="assets/Husam_Jad_CV.pdf" download="Husam_Jad_CV.pdf" class="btn-secondary mobile-drawer-btn mb-2" data-i18n="btnDownloadCv">
-          📄 تحميل السيرة الذاتية (PDF)
-        </a>
-        <a href="#contact" class="btn-primary mobile-drawer-btn" data-i18n="btnHireMe">تواصل مع حسام</a>
+        <a href="assets/Husam_Jad_CV.pdf" download="Husam_Jad_CV.pdf" class="cv-pill" data-i18n="navCv">CV</a>
+
+        <button id="mobileMenuBtn" class="hamburger-btn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="ham-line line-top"></span>
+          <span class="ham-line line-bottom"></span>
+        </button>
       </div>
-    </div>
+    </nav>
   </header>
 
-  <main>
-    <!-- Executive Hero Section with Transparent Portrait -->
+  <!-- Full-Screen Mobile Glass Drawer -->
+  <div id="mobileDrawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <ul class="mobile-nav-list">
+        <li><a href="#work" class="mobile-link" data-i18n="navWork">الأعمال</a></li>
+        <li><a href="#practice" class="mobile-link" data-i18n="navPractice">مجالات العمل</a></li>
+        <li><a href="#experience" class="mobile-link" data-i18n="navExperience">المسار المهني</a></li>
+        <li><a href="#contact" class="mobile-link" data-i18n="navContact">تواصل</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="assets/Husam_Jad_CV.pdf" download="Husam_Jad_CV.pdf" class="btn-island btn-primary-ink" data-i18n="btnDownloadCv">
+          <span>تحميل السيرة الذاتية PDF</span>
+          <span class="btn-icon-circle" aria-hidden="true">
+            <svg class="icon-stroke icon-dir" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Section 1: Editorial Split Hero -->
     <section class="hero-section">
-      <div class="container hero-layout">
-        <div class="hero-text-content">
-          <div class="hero-status-tag">
-            <span class="status-indicator"></span>
-            <span data-i18n="heroStatus">متاح للاستشارات المالية وبناء أنظمة الـ ERP والمتاجر الإلكترونية</span>
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-i18n="heroEyebrow">متاح للمشاريع والاستشارات المختارة</span>
           </div>
 
-          <h1 class="hero-heading" data-i18n="heroTitle">
-            أ. حسام جاد (Husam Jad) — استشاري الأنظمة المالية والمحاسبية ومطور المنصات الرقمية
-          </h1>
+          <h1 class="hero-name" data-i18n="heroName">حسام جاد</h1>
+          <p class="hero-role" data-i18n="heroRole">استشاري أنظمة مالية ومطور منصات رقمية</p>
 
-          <p class="hero-lead" data-i18n="heroDesc">
-            محاسب مالي ومطور حلول مالية ورقمية متكاملة. أجمع بين خبرة عملية تزيد عن 3 سنوات في إمساك الدفاتر المحاسبية، إعداد القوائم المالية الختامية وفق معايير (IFRS)، التسويات المصرفية، وإدارة مسيرات الأجور، وبين الهندسة البرمجية لبناء المنصات الأكاديمية والتجارية المتكاملة وأنظمة الـ ERP السحابية.
+          <p class="hero-bio" data-i18n="heroBio">
+            أجمع بين الخبرة العملية في المحاسبة المالية وإعداد التقارير وفق معايير <bdi dir="ltr">IFRS</bdi>، وبين هندسة وبناء المنصات الإنتاجية السحابية وأنظمة الـ <bdi dir="ltr">ERP</bdi> والمتاجر الإلكترونية من الفكرة حتى الإطلاق.
           </p>
 
-          <div class="hero-btn-row">
-            <a href="#projects" class="btn-primary" data-i18n="btnProjects">
-              استعراض المشاريع والأنظمة
+          <div class="hero-cta-row">
+            <a href="#work" class="btn-island btn-primary-ink" data-i18n-btn="btnWork">
+              <span data-i18n="btnWork">استعراض الأعمال</span>
+              <span class="btn-icon-circle" aria-hidden="true">
+                <svg class="icon-stroke icon-dir" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </span>
             </a>
-            <a href="assets/Husam_Jad_CV.pdf" download="Husam_Jad_CV.pdf" class="btn-secondary btn-cv-hero" data-i18n="btnDownloadCv">
-              📄 تحميل السيرة الذاتية (PDF)
-            </a>
-            <a href="https://github.com/hossam2003gad-lgtm" target="_blank" rel="noopener" class="btn-secondary" data-i18n="btnGithub">
-              GitHub
-            </a>
-            <a href="https://wa.me/970567330344" target="_blank" rel="noopener" class="btn-secondary" data-i18n="btnContact">
-              محادثة عبر واتساب
+
+            <a href="assets/Husam_Jad_CV.pdf" download="Husam_Jad_CV.pdf" class="btn-island btn-secondary-outline" data-i18n="btnDownloadCv">
+              <span>السيرة الذاتية PDF</span>
             </a>
           </div>
 
-          <div class="hero-stats-strip">
-            <div class="stat-box">
-              <span class="stat-number">3+</span>
-              <span class="stat-label" data-i18n="statExp">سنوات خبرة محاسبية</span>
+          <div class="hero-quiet-links">
+            <a href="https://github.com/hossam2003gad-lgtm" target="_blank" rel="noopener" class="quiet-link">
+              <svg class="icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-7 0C5.27.65 4.09 1 4.09 1A5.07 5.07 0 0 0 4 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 8 18.13V22"/></svg>
+              <bdi dir="ltr">GitHub</bdi>
+            </a>
+            <span class="quiet-sep" aria-hidden="true">/</span>
+            <a href="https://www.linkedin.com/in/husam-j-566778413" target="_blank" rel="noopener" class="quiet-link">
+              <svg class="icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              <bdi dir="ltr">LinkedIn</bdi>
+            </a>
+            <span class="quiet-sep" aria-hidden="true">/</span>
+            <a href="mailto:husam.jad@outlook.com" class="quiet-link">
+              <svg class="icon-stroke" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              <bdi dir="ltr">husam.jad@outlook.com</bdi>
+            </a>
+          </div>
+
+          <div class="hero-ledger">
+            <div class="ledger-item">
+              <span class="ledger-num"><bdi dir="ltr">3+</bdi></span>
+              <span class="ledger-label" data-i18n="statExp">سنوات خبرة مالية</span>
             </div>
-            <div class="stat-box">
-              <span class="stat-number">IFRS</span>
-              <span class="stat-label" data-i18n="statAudit">معايير التقارير والتدقيق</span>
+            <div class="ledger-item">
+              <span class="ledger-num"><bdi dir="ltr">IFRS</bdi></span>
+              <span class="ledger-label" data-i18n="statAudit">تقارير مالية وتدقيق</span>
             </div>
-            <div class="stat-box">
-              <span class="stat-number">ERP & Web</span>
-              <span class="stat-label" data-i18n="statErp">منصات سحابية ومتاجر</span>
-            </div>
-            <div class="stat-box">
-              <span class="stat-number">40+</span>
-              <span class="stat-label" data-i18n="statWorkers">عاملاً إدارة أجور وبصمة</span>
+            <div class="ledger-item">
+              <span class="ledger-num"><bdi dir="ltr">5</bdi></span>
+              <span class="ledger-label" data-i18n="statSystems">أنظمة ومنصات إنتاجية</span>
             </div>
           </div>
         </div>
 
-        <!-- Transparent Cutout Portrait on Executive Pedestal -->
-        <div class="portrait-container">
-          <div class="portrait-pedestal">
-            <div class="portrait-backdrop-shape"></div>
-            <img src="assets/hossam_transparent.png" alt="أ. حسام جاد - استشاري الأنظمة المالية" class="portrait-photo-cutout" loading="eager">
-            <div class="portrait-badge-card">
-              <div class="portrait-badge-name" data-i18n="portraitName">أ. حسام جاد</div>
-              <div class="portrait-badge-role" data-i18n="portraitRole">استشاري الأنظمة المالية ومطور برمجيات الـ ERP</div>
+        <!-- Portrait inside Machined Double-Bezel Frame -->
+        <div class="hero-portrait-col" data-reveal>
+          <div class="bezel-shell portrait-shell">
+            <div class="bezel-core portrait-core">
+              <img src="assets/avatar_portrait.png" alt="Husam Jad" class="portrait-img" loading="eager">
             </div>
+          </div>
+          <div class="portrait-caption">
+            <span class="portrait-cap-name" data-i18n="portraitCapName">حسام جاد</span>
+            <span class="portrait-cap-loc" data-i18n="portraitCapLoc">محاسبة مالية وهندسة نظم</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Core Advisory Practice Areas (Services) -->
-    <section id="services" class="section section-bg-subtle">
+    <!-- Section 2: Selected Work -->
+    <section id="work" class="section">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag" data-i18n="servicesTag">الخدمات الاستشارية والحلول</span>
-          <h2 class="section-heading" data-i18n="servicesTitle">مجالات الاستشارة والخبرة المؤسسية</h2>
-          <p class="section-subtext" data-i18n="servicesDesc">
-            حلول متكاملة تجمع بين الدقة المحاسبية القانونية والقدرة الهندسية البرمجية لدعم نمو الشركات والمنشآت.
+        <div class="section-head" data-reveal>
+          <span class="eyebrow-pill" data-i18n="workEyebrow">الأعمال والمنصات المختارة</span>
+          <h2 class="section-title" data-i18n="workTitle">أنظمة ومنصات في بيئة الإنتاج</h2>
+          <p class="section-desc" data-i18n="workDesc">
+            مشاريع برمجية ومالية حقيقية تم تصميمها ونشرها لخدمة مؤسسات تعليمية وتجارية وأنظمة إدارة موارد.
           </p>
         </div>
 
-        <div id="servicesGrid" class="services-grid"></div>
-      </div>
-    </section>
-
-    <!-- Projects & Systems Showcase -->
-    <section id="projects" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag" data-i18n="projectsTag">سابقة الأعمال الموثقة</span>
-          <h2 class="section-heading" data-i18n="projectsTitle">أنظمة مالية وتطبيقات محاسبية ومتاجر إلكترونية واقعية</h2>
-          <p class="section-subtext" data-i18n="projectsDesc">
-            حلول برمجية ومحاسبية تم تصميمها وتطبيقها فعلياً لخدمة المنشآت التجارية والمؤسسات الإغاثية والأنشطة الرقمية. انقر على أي صورة لتكبيرها واستعراض تفاصيلها.
-          </p>
-        </div>
-
+        <div id="workFilters" class="work-filters" role="tablist" aria-label="تصفية المشاريع"></div>
         <div id="projectsGrid" class="projects-grid"></div>
       </div>
     </section>
 
-    <!-- Core Competencies Matrix -->
-    <section id="skills" class="section section-bg-subtle">
+    <!-- Section 3: Practice Areas -->
+    <section id="practice" class="section section-tinted">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag" data-i18n="skillsTag">القدرات الفنية والمؤسسية</span>
-          <h2 class="section-heading" data-i18n="skillsTitle">الكفاءات والأنظمة المتكاملة</h2>
-          <p class="section-subtext" data-i18n="skillsDesc">
-            إتقان شامل للبرمجيات المحاسبية القياسية، المعايير المالية الدولية، وتطوير المنصات الرقمية المتخصصة.
-          </p>
+        <div class="section-head" data-reveal>
+          <span class="eyebrow-pill" data-i18n="practiceEyebrow">مجالات التخصص</span>
+          <h2 class="section-title" data-i18n="practiceTitle">ثلاث ركائز تجمع الدقة المالية بالتنفيذ البرمجي</h2>
         </div>
 
-        <div id="competenciesGrid" class="competencies-grid"></div>
+        <div id="practiceGrid" class="practice-grid"></div>
       </div>
     </section>
 
-    <!-- Career Timeline -->
-    <section id="career" class="section">
+    <!-- Section 4: Career, Education & Credentials -->
+    <section id="experience" class="section">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag" data-i18n="careerTag">المسار المهني والأكاديمي</span>
-          <h2 class="section-heading" data-i18n="careerTitle">الخبرات العملية والتعليم</h2>
-          <p class="section-subtext" data-i18n="careerDesc">
-            محطات عملية حقيقية في مسك الدفاتر، التسويات البنكية، إدارة سلاسل التوريد، وحوكمة الصرف المالي.
-          </p>
+        <div class="section-head" data-reveal>
+          <span class="eyebrow-pill" data-i18n="expEyebrow">المسار المهني والأكاديمي</span>
+          <h2 class="section-title" data-i18n="expTitle">الخبرات العملية والشهادات</h2>
         </div>
 
-        <div id="timelineContainer" class="timeline-container"></div>
+        <div id="experienceLedger" class="exp-ledger"></div>
+
+        <div id="credentialsStrip" class="creds-strip" data-reveal></div>
       </div>
     </section>
 
-    <!-- Credentials & Certifications -->
-    <section id="creds" class="section section-bg-subtle">
+    <!-- Section 5: Executive Contact Closing Panel -->
+    <section id="contact" class="section section-closing">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag" data-i18n="credsTag">المؤهلات والاعتمادات</span>
-          <h2 class="section-heading" data-i18n="credsTitle">الشهادات المهنية والأكاديمية</h2>
-          <p class="section-subtext" data-i18n="credsDesc">
-            شهادات معتمدة تعزز الممارسة المهنية في المحاسبة المالية، المراقبة والتقييم، وإدارة النظم.
-          </p>
-        </div>
+        <div class="bezel-shell contact-shell" data-reveal>
+          <div class="bezel-core contact-core">
+            <div class="contact-top">
+              <span class="eyebrow-pill eyebrow-dark" data-i18n="contactEyebrow">التواصل المباشر</span>
+              <h2 class="contact-title" data-i18n="contactTitle">هل تبحثون عن ضبط مالي دقيق أو بناء منصة رقمية متكاملة؟</h2>
+              <p class="contact-desc" data-i18n="contactDesc">
+                متاح للاستشارات المحاسبية، تطوير أنظمة الـ ERP، وبناء المنصات والمتاجر الإلكترونية عالية التحويل.
+              </p>
+            </div>
 
-        <div id="credsGrid" class="creds-grid"></div>
-      </div>
-    </section>
+            <div class="contact-actions">
+              <a href="mailto:husam.jad@outlook.com" class="btn-island btn-light-ink">
+                <span data-i18n="btnEmail">مراسلة عبر البريد</span>
+                <span class="btn-icon-circle btn-icon-dark" aria-hidden="true">
+                  <svg class="icon-stroke icon-dir" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                </span>
+              </a>
 
-    <!-- Contact & Hire Me -->
-    <section id="contact" class="section">
-      <div class="container">
-        <div class="contact-container">
-          <h2 class="contact-headline" data-i18n="contactHeadline">جاهز للمساهمة في ضبط وتطوير عملياتكم المالية والرقمية</h2>
-          <p class="contact-subtext" data-i18n="contactDesc">
-            سواء كنتم بحاجة إلى محاسب مالي دقيق لإمساك الدفاتر وإعداد التسويات والقوائم الختامية، أو بناء وتطوير نظام ERP مالي وسحابي، أو إنشاء متجر إلكتروني احترافي متكامل، أنا جاهز لتقديم قيمة ملموسة وفورية.
-          </p>
+              <a href="https://wa.me/970567330344" target="_blank" rel="noopener" class="btn-island btn-ghost-light">
+                <span data-i18n="btnWhatsapp">واتساب</span>
+                <bdi dir="ltr">+970 56 733 0344</bdi>
+              </a>
 
-          <div class="contact-buttons-group">
-            <a href="https://wa.me/970567330344" target="_blank" rel="noopener" class="contact-btn btn-whatsapp">
-              <span>💬</span>
-              <span data-i18n="btnWhatsapp">محادثة واتساب مباشرة</span>
-              <span style="direction: ltr; font-weight: 700;">(+970 56 733 0344)</span>
-            </a>
+              <a href="https://github.com/hossam2003gad-lgtm" target="_blank" rel="noopener" class="btn-island btn-ghost-light">
+                <bdi dir="ltr">GitHub</bdi>
+              </a>
 
-            <a href="mailto:husam.jad@outlook.com" class="contact-btn">
-              <span>✉️</span>
-              <span data-i18n="btnEmail">إرسال بريد إلكتروني</span>
-              <span style="direction: ltr; font-weight: 700;">(husam.jad@outlook.com)</span>
-            </a>
+              <a href="https://www.linkedin.com/in/husam-j-566778413" target="_blank" rel="noopener" class="btn-island btn-ghost-light">
+                <bdi dir="ltr">LinkedIn</bdi>
+              </a>
 
-            <a href="https://github.com/hossam2003gad-lgtm" target="_blank" rel="noopener" class="contact-btn">
-              <span>💻</span>
-              <span data-i18n="btnGithubProfile">حساب GitHub</span>
-              <span style="direction: ltr; font-weight: 700;">(@hossam2003gad-lgtm)</span>
-            </a>
+              <a href="assets/Husam_Jad_CV.pdf" download="Husam_Jad_CV.pdf" class="btn-island btn-ghost-light">
+                <span data-i18n="btnDownloadCvShort">CV PDF</span>
+              </a>
 
-            <a href="https://www.linkedin.com/in/husam-j-566778413" target="_blank" rel="noopener" class="contact-btn">
-              <span>🔗</span>
-              <span data-i18n="btnLinkedin">LinkedIn</span>
-            </a>
+              <button id="copyEmailBtn" type="button" class="btn-island btn-ghost-light">
+                <span data-i18n="btnCopyEmail">نسخ الإيميل</span>
+              </button>
+            </div>
 
-            <a href="assets/Husam_Jad_CV.pdf" download="Husam_Jad_CV.pdf" class="contact-btn btn-cv-contact">
-              <span>📄</span>
-              <span data-i18n="btnDownloadCv">تحميل السيرة الذاتية (PDF)</span>
-            </a>
-
-            <button class="contact-btn" onclick="copyPhone()">
-              <span>📋</span>
-              <span data-i18n="btnCopyPhone">نسخ رقم الهاتف</span>
-            </button>
+            <div id="copyToast" class="copy-toast" role="status" aria-live="polite"></div>
           </div>
-
-          <div id="copyToast" class="contact-toast" data-i18n="copySuccess">تم نسخ رقم الهاتف بنجاح!</div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      <p data-i18n="footerText">© 2026 أ. حسام جاد (Husam Jad) — استشاري الأنظمة المالية والمحاسبية ومطور الحلول الرقمية. جميع الحقوق محفوظة.</p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footerText">© 2026 حسام جاد (Husam Jad) — استشاري أنظمة مالية ومطور منصات رقمية.</p>
     </div>
   </footer>
 
-  <!-- Modal Dialog with Gallery Support -->
-  <div id="projectModal" class="modal-overlay">
-    <div class="modal-dialog">
-      <button id="modalCloseBtn" class="modal-close-btn" aria-label="إغلاق">✕</button>
-      <span id="modalTag" class="modal-project-tag"></span>
-      <h3 id="modalTitle" class="modal-project-title"></h3>
-      <div id="modalContent" class="modal-content-area"></div>
+  <!-- Case Study Modal -->
+  <div id="projectModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bezel-shell modal-shell">
+      <div class="bezel-core modal-core">
+        <div class="modal-head">
+          <div>
+            <span id="modalTag" class="project-tag"></span>
+            <h3 id="modalTitle" class="modal-title"></h3>
+          </div>
+          <button id="modalCloseBtn" class="icon-close-btn" type="button" aria-label="إغلاق">
+            <svg class="icon-stroke" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div id="modalContent" class="modal-body"></div>
+      </div>
     </div>
   </div>
 
-  <!-- Fullscreen Interactive Image Lightbox -->
-  <div id="imageLightbox" class="lightbox-overlay" aria-hidden="true" role="dialog">
-    <div class="lightbox-toolbar">
-      <div class="lightbox-counter" id="lightboxCounter">1 / 1</div>
-      <div class="lightbox-actions">
-        <button id="lightboxZoomToggle" class="lightbox-btn" title="تبديل حجم العرض">🔍</button>
-        <button id="lightboxCloseBtn" class="lightbox-btn" title="إغلاق (Esc)">✕</button>
+  <!-- Fullscreen Lightbox -->
+  <div id="imageLightbox" class="lightbox-overlay" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-bar">
+      <span id="lightboxCounter" class="lightbox-counter">1 / 1</span>
+      <div class="lightbox-controls">
+        <button id="lightboxZoomToggle" class="lightbox-icon-btn" type="button" aria-label="تكبير">
+          <svg class="icon-stroke" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v6M8 11h6"/></svg>
+        </button>
+        <button id="lightboxCloseBtn" class="lightbox-icon-btn" type="button" aria-label="إغلاق">
+          <svg class="icon-stroke" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
       </div>
     </div>
 
-    <button id="lightboxPrevBtn" class="lightbox-nav-btn prev" title="السابق (←)">‹</button>
-    <button id="lightboxNextBtn" class="lightbox-nav-btn next" title="التالي (→)">›</button>
+    <button id="lightboxPrevBtn" class="lightbox-nav prev" type="button" aria-label="السابق">
+      <svg class="icon-stroke" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <button id="lightboxNextBtn" class="lightbox-nav next" type="button" aria-label="التالي">
+      <svg class="icon-stroke" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
 
-    <div class="lightbox-content-wrap">
-      <img id="lightboxImg" class="lightbox-img" src="" alt="">
+    <div class="lightbox-stage">
+      <img id="lightboxImg" class="lightbox-img" alt="">
       <div id="lightboxCaption" class="lightbox-caption"></div>
     </div>
   </div>
