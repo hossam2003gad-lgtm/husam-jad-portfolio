@@ -369,6 +369,7 @@ const I18N = {
     contactDesc: "متاح للاستشارات المحاسبية، تطوير أنظمة الـ ERP، وبناء المنصات والمتاجر الإلكترونية عالية التحويل.",
     btnEmail: "مراسلة عبر البريد",
     btnWhatsapp: "واتساب",
+    btnCall: "اتصال",
     btnCopyEmail: "نسخ الإيميل",
     copySuccess: "تم نسخ البريد الإلكتروني husam.jad@outlook.com",
     footerText: "© 2026 حسام جاد (Husam Jad) — استشاري أنظمة مالية ومطور منصات رقمية."
@@ -414,6 +415,7 @@ const I18N = {
     contactDesc: "Available for corporate accounting advisory, custom ERP engineering, and high-conversion web & e-commerce builds.",
     btnEmail: "Email Directly",
     btnWhatsapp: "WhatsApp",
+    btnCall: "Call",
     btnCopyEmail: "Copy Email",
     copySuccess: "Copied husam.jad@outlook.com to clipboard.",
     footerText: "© 2026 Husam Jad — Financial Systems Consultant & Full-Stack Architect."
