@@ -208,6 +208,84 @@ const PROJECTS = [
         </ul>
       `
     }
+  },
+  {
+    id: "english-academy",
+    category: "platforms",
+    tag: { ar: "منصة تعليمية ومعلم ذكي AI", en: "EdTech & AI Tutor Platform" },
+    title: {
+      ar: "الأكاديمية التفاعلية لتعلم الإنجليزية + المعلم الذكي AI",
+      en: "Interactive Arabic-RTL English Learning Academy + AI Tutor"
+    },
+    previewImg: null,
+    schematic: {
+      code: "EDTECH // RTL-AI",
+      status: { ar: "منشور على Vercel", en: "Live on Vercel" },
+      nodes: ["Arabic-RTL Studio", "Adaptive Scheduler", "Multi-LLM AI Tutor", "Supabase RLS Sync"]
+    },
+    link: "https://hossam-english-academy.vercel.app",
+    github: "https://github.com/hossam2003gad-lgtm/hossam-english-academy",
+    desc: {
+      ar: "منصة تعليمية تفاعلية باللغة العربية (RTL) لبناء الطلاقة الإنجليزية من A2 إلى B1/B2، تضم مجدول دراسة تكيفي، مشغل يوتيوب مقسّم بالمقاطع، ومعلم ذكي متعدد المزودين مع مزامنة Supabase.",
+      en: "Arabic-first (RTL) interactive English learning academy (A2 to B1/B2) featuring an adaptive delay-rebalancing study scheduler, timestamped YouTube studio, multi-provider AI Tutor, and Supabase RLS sync."
+    },
+    tools: ["React", "TypeScript", "Vite", "Vercel Serverless", "Supabase"],
+    gallery: [],
+    details: {
+      ar: `
+        <h4>المميزات التعليمية والهندسية</h4>
+        <ul>
+          <li><strong>معلم ذكي متعدد المسارات:</strong> وسيط <bdi dir="ltr">/api/chat</bdi> على <bdi dir="ltr">Vercel</bdi> يدعم نماذج مجانية متعددة مع وضع عمل محلي دون اتصال.</li>
+          <li><strong>خطة تكيّفية ومزامنة سحابية:</strong> إعادة جدولة تلقائية للمهام المتأخرة ومزامنة محمية بسياسات <bdi dir="ltr">Supabase RLS</bdi>.</li>
+        </ul>
+      `,
+      en: `
+        <h4>Learning Architecture & AI Tutor</h4>
+        <ul>
+          <li><strong>Resilient AI Tutor Proxy:</strong> Serverless <bdi dir="ltr">/api/chat</bdi> gateway routing across free LLM providers with an offline fallback tutor.</li>
+          <li><strong>Adaptive Scheduler & Cloud Sync:</strong> Automatic delay rebalancing paired with per-user <bdi dir="ltr">Supabase RLS</bdi> persistence.</li>
+        </ul>
+      `
+    }
+  },
+  {
+    id: "husam-career-os",
+    category: "platforms",
+    tag: { ar: "جناح سطح مكتب وأتمتة ذكية", en: "Native Desktop Career & Automation Suite" },
+    title: {
+      ar: "Husam Career OS — منظومة إدارة المسار الوظيفي والأتمتة",
+      en: "Husam Career OS — Native Desktop Career & Automation Suite"
+    },
+    previewImg: null,
+    schematic: {
+      code: "DESKTOP // PY-MCP",
+      status: { ar: "منظومة محلية", en: "Local Suite" },
+      nodes: ["PySide6 + FastAPI", "ATS & Copy Hygiene", "ReportLab PDF Engine", "WhatsApp MCP"]
+    },
+    link: null,
+    github: null,
+    desc: {
+      ar: "تطبيق سطح مكتب ويب محلي يوحّد استكشاف الفرص الوظيفية، تقييم التوافق (ATS)، توليد ملفات السيرة الذاتية والبورتفوليو PDF، والأتمتة المساعدة عبر Playwright وتكامل WhatsApp MCP.",
+      en: "Local-first PySide6 desktop and FastAPI suite unifying bilingual job discovery, ATS scoring, ReportLab CV & Portfolio PDF synthesis, assisted Playwright workflows, and WhatsApp MCP alerts."
+    },
+    tools: ["Python", "PySide6", "FastAPI", "SQLite", "Playwright", "WhatsApp MCP"],
+    gallery: [],
+    details: {
+      ar: `
+        <h4>بنية التشغيل المحلية والرقابة البشرية</h4>
+        <ul>
+          <li><strong>واجهة سطح مكتب أصلية:</strong> مبنية بـ <bdi dir="ltr">PySide6</bdi> فوق خادم <bdi dir="ltr">FastAPI</bdi> وقاعدة بيانات <bdi dir="ltr">SQLite</bdi> مع فحوصات صارمة لجودة النصوص.</li>
+          <li><strong>أتمتة مسؤولة:</strong> توقف آمن عند بوابات التحقق وإشعارات فورية عبر <bdi dir="ltr">WhatsApp MCP</bdi> قبل أي إرسال نهائي.</li>
+        </ul>
+      `,
+      en: `
+        <h4>Local-First Architecture & Human-in-the-Loop Controls</h4>
+        <ul>
+          <li><strong>Native Desktop Shell:</strong> <bdi dir="ltr">PySide6</bdi> workstation powered by <bdi dir="ltr">FastAPI</bdi>, <bdi dir="ltr">SQLite</bdi>, and automated copy-hygiene validation.</li>
+          <li><strong>Assisted Execution:</strong> Safe Playwright pauses on authentication/verification gates with real-time <bdi dir="ltr">WhatsApp MCP</bdi> notifications.</li>
+        </ul>
+      `
+    }
   }
 ];
 
@@ -344,6 +422,8 @@ const I18N = {
     btnWork: "استعراض الأعمال",
     btnDownloadCv: "السيرة الذاتية PDF",
     btnDownloadCvShort: "CV PDF",
+    btnDownloadPortfolio: "ملف الأعمال PDF",
+    btnDownloadPortfolioShort: "Portfolio PDF",
     statExp: "سنوات خبرة مالية",
     statAudit: "تقارير مالية وتدقيق",
     statSystems: "أنظمة ومنصات إنتاجية",
@@ -390,9 +470,11 @@ const I18N = {
     btnWork: "Selected Work",
     btnDownloadCv: "Download CV (PDF)",
     btnDownloadCvShort: "CV PDF",
+    btnDownloadPortfolio: "Portfolio PDF",
+    btnDownloadPortfolioShort: "Portfolio PDF",
     statExp: "Years Financial Experience",
     statAudit: "Reporting & Audit Controls",
-    statSystems: "Production Systems Built",
+    statSystems: "Production Systems & Platforms",
     portraitCapName: "Husam Jad",
     portraitCapLoc: "Finance & Systems Engineering",
     workEyebrow: "Selected Work",
